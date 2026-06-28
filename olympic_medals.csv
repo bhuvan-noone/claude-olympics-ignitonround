@@ -1,0 +1,5 @@
+LLM Model Selection,gpt-4o
+Max Completion Tokens,4096
+Algorithm,uppercase_transform
+Score,0.95
+Ground Truth Match,True
