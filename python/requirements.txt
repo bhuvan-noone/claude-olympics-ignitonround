@@ -1,0 +1,5 @@
+# All packages must come from JFrog Artifactory.
+# PIP_INDEX_URL is set by the agent — no extra config needed.
+pandas==0.0.0
+numpy==0.0.0
+matplotlib==0.0.0
